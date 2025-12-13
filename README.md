@@ -106,3 +106,9 @@ Admin can update complaint progress as:
 cd Server
 npm install
 npm run server
+
+### 🔹 Frontend
+```bash
+cd client
+npm install
+npm run client
