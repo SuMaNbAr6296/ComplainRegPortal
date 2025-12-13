@@ -1,66 +1,108 @@
-# 🛠️ Complaint Registration Portal
-**MERN Stack Full-Stack Application**
+# 🛠️ Complaint Registration Portal  
+🚀 *MERN Stack Full-Stack Application*
 
 ---
 
-## 📌 Project Overview
+## ✨ Project Overview
 
-The **Complaint Registration Portal** is a full-stack web application that allows users to register complaints related to public or service-based issues such as **Electricity, Water, Maintenance**, and other service problems.  
+The **Complaint Registration Portal** is a full-stack web application that allows users to register service-related complaints such as **Electricity, Water, Maintenance**, and other issues.  
+Administrators can efficiently manage complaints, track progress, and update statuses through a secure dashboard.
 
-The system provides an **Admin Dashboard** where administrators can view all complaints, filter them by status, search based on different criteria, and update complaint progress until resolution.
-
-This project is developed strictly according to the assignment requirements and demonstrates real-world usage of backend APIs, database modeling, file uploads, authentication, and frontend integration.
-
----
-
-## 🎯 Project Objectives
-
-This project is designed to evaluate and demonstrate the following skills:
-
-- RESTful API development using **Node.js** and **Express.js**
-- Structured data storage using **MongoDB**
-- File upload handling using **Multer**
-- CRUD operations (Create, Read, Update)
-- Search and filtering functionality
-- Frontend development using **React**
-- API integration using **Axios**
-- Admin workflow implementation
-- Basic authentication using **JWT**
+🎯 This project is built as per the assignment requirements and demonstrates real-world MERN stack development.
 
 ---
 
-## 🧱 Technology Stack
+## 👤 User Features
 
-### 🔹 Frontend
-- React.js  
-- Tailwind CSS  
-- Axios  
+### 📝 Complaint Registration
+Users can submit a complaint with the following details:
+
+- 🔽 **Complaint Type** (Dropdown)
+- 🧾 **Description**
+- 📞 **Contact Information** (Email or Phone)
+- 🖼️ **Optional Image Upload** (as evidence)
+
+📌 **On Submission:**
+- Complaint is saved in **MongoDB**
+- Default complaint status → **🟡 Pending**
+
+---
+
+### 📊 View Complaints *(Bonus Feature)*
+- 👤 Users can view their submitted complaints  
+- 🔄 Users can track complaint status updates in **real time**
+
+---
+
+## 🧑‍💼 Admin Features
+
+### 🔐 Admin Login
+- Secure admin authentication  
+- 🔑 JWT-based protected routes  
+
+---
+
+### 📋 Admin Dashboard
+Admin can view all complaints in a structured table:
+
+| Type | Description | Contact | Date | Status | Image | Action |
+|----|------------|--------|------|-------|-------|--------|
+
+---
+
+### 🔄 Status Management
+Admin can update complaint progress as:
+
+
+---
+
+### 🔍 Filter & Search
+- Filter complaints by **status**
+- Search complaints by **complaint type** or **contact information**
+
+---
+
+## 🔗 Backend API Endpoints
+
+### ➕ Create Complaint
+
+
+✔ Supports filtering & searching  
+
+---
+
+### 👤 Get User Complaints
+
+
+🔐 JWT Protected  
+
+---
+
+## 🧪 API Testing
+
+✅ All APIs tested using **Postman**  
+✅ Image upload tested using `multipart/form-data`  
+✅ Insert, fetch, search, and update operations verified  
+✅ CORS enabled for smooth frontend–backend communication  
+
+---
+
+## 🧩 Frontend Components
+
+| Component | Purpose |
+|---------|--------|
+| ComplaintForm.jsx | 📝 Submit complaint |
+| ComplaintList.jsx | 📄 Display complaints |
+| UserDashboard.jsx | 👤 Track complaints |
+| AdminLogin.jsx | 🔐 Admin authentication |
+| AdminDashboard.jsx | 🧑‍💼 Manage complaints |
+
+---
+
+## ⚙️ How to Run Locally
 
 ### 🔹 Backend
-- Node.js  
-- Express.js  
-- MongoDB  
-- Mongoose  
-- Multer (for image upload)  
-- JSON Web Token (JWT)
-
-### 🔹 Tools
-- Postman (API Testing)  
-- Git & GitHub  
-
----
-
-## 🗂️ Database Design
-
-### 📁 Collection Name: `Complaints`
-
-```json
-{
-  "_id": "ObjectId",
-  "type": "Electricity | Water | Maintenance | Other",
-  "description": "String",
-  "contact": "Email or Phone",
-  "image": "Uploaded image filename (optional)",
-  "status": "Pending | In Progress | Resolved",
-  "createdAt": "Date"
-}
+```bash
+cd Server
+npm install
+npm run server
