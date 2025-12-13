@@ -1,0 +1,12 @@
+# client
+client/node_modules/
+client/dist/
+
+# server
+Server/node_modules/
+
+# environment
+.env
+
+# misc
+.qodo/
