@@ -53,6 +53,7 @@ Admin can view all complaints in a structured table:
 ### 🔄 Status Management
 Admin can update complaint progress as:
 
+🟡 Pending  ➜  🔵 In Progress  ➜  🟢 Resolved
 
 ---
 
@@ -106,3 +107,4 @@ Admin can update complaint progress as:
 cd Server
 npm install
 npm run server
+
