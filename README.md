@@ -69,6 +69,34 @@ Admin can update complaint progress as:
 
 
 ✔ Supports filtering & searching  
+POST /api/complaints
+
+📎 Uses `multipart/form-data`  
+📷 Supports image upload  
+
+---
+
+### 📥 Get All Complaints (Admin)
+
+
+GET /api/complaints
+
+✔ Supports filtering & searching  
+
+---
+
+### 👤 Get User Complaints
+
+
+GET /api/complaints/my?contact=value
+
+
+---
+
+### ✏️ Update Complaint Status (Admin)
+
+
+PUT /api/complaints/:id
 
 ---
 
@@ -107,4 +135,5 @@ Admin can update complaint progress as:
 cd Server
 npm install
 npm run server
+
 
